@@ -279,6 +279,7 @@
 | [0627-swap-sex-of-employees](https://github.com/asif-2123/LeetCode_DSA/tree/master/0627-swap-sex-of-employees) |
 | [1045-customers-who-bought-all-products](https://github.com/asif-2123/LeetCode_DSA/tree/master/1045-customers-who-bought-all-products) |
 | [1050-actors-and-directors-who-cooperated-at-least-three-times](https://github.com/asif-2123/LeetCode_DSA/tree/master/1050-actors-and-directors-who-cooperated-at-least-three-times) |
+| [1068-product-sales-analysis-i](https://github.com/asif-2123/LeetCode_DSA/tree/master/1068-product-sales-analysis-i) |
 | [3451-find-invalid-ip-addresses](https://github.com/asif-2123/LeetCode_DSA/tree/master/3451-find-invalid-ip-addresses) |
 ## Sliding Window
 |  |
