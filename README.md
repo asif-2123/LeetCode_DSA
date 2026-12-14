@@ -23,6 +23,7 @@
 | ------- |
 | [0022-generate-parentheses](https://github.com/asif-2123/LeetCode_DSA/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/asif-2123/LeetCode_DSA/tree/master/0032-longest-valid-parentheses) |
+| [0070-climbing-stairs](https://github.com/asif-2123/LeetCode_DSA/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/asif-2123/LeetCode_DSA/tree/master/0509-fibonacci-number) |
 | [0678-valid-parenthesis-string](https://github.com/asif-2123/LeetCode_DSA/tree/master/0678-valid-parenthesis-string) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/asif-2123/LeetCode_DSA/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -129,6 +130,7 @@
 ## Math
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/asif-2123/LeetCode_DSA/tree/master/0070-climbing-stairs) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/asif-2123/LeetCode_DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/asif-2123/LeetCode_DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0509-fibonacci-number](https://github.com/asif-2123/LeetCode_DSA/tree/master/0509-fibonacci-number) |
@@ -219,6 +221,7 @@
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/asif-2123/LeetCode_DSA/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/asif-2123/LeetCode_DSA/tree/master/0509-fibonacci-number) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/asif-2123/LeetCode_DSA/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Combinatorics
