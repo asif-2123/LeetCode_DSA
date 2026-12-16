@@ -89,6 +89,7 @@
 | [1254-number-of-closed-islands](https://github.com/asif-2123/LeetCode_DSA/tree/master/1254-number-of-closed-islands) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/asif-2123/LeetCode_DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/asif-2123/LeetCode_DSA/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+| [1992-find-all-groups-of-farmland](https://github.com/asif-2123/LeetCode_DSA/tree/master/1992-find-all-groups-of-farmland) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/asif-2123/LeetCode_DSA/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/asif-2123/LeetCode_DSA/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/asif-2123/LeetCode_DSA/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -127,6 +128,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/asif-2123/LeetCode_DSA/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0301-remove-invalid-parentheses](https://github.com/asif-2123/LeetCode_DSA/tree/master/0301-remove-invalid-parentheses) |
 | [1254-number-of-closed-islands](https://github.com/asif-2123/LeetCode_DSA/tree/master/1254-number-of-closed-islands) |
+| [1992-find-all-groups-of-farmland](https://github.com/asif-2123/LeetCode_DSA/tree/master/1992-find-all-groups-of-farmland) |
 ## Math
 |  |
 | ------- |
@@ -243,10 +245,12 @@
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/asif-2123/LeetCode_DSA/tree/master/0104-maximum-depth-of-binary-tree) |
 | [1254-number-of-closed-islands](https://github.com/asif-2123/LeetCode_DSA/tree/master/1254-number-of-closed-islands) |
+| [1992-find-all-groups-of-farmland](https://github.com/asif-2123/LeetCode_DSA/tree/master/1992-find-all-groups-of-farmland) |
 ## Matrix
 |  |
 | ------- |
 | [1254-number-of-closed-islands](https://github.com/asif-2123/LeetCode_DSA/tree/master/1254-number-of-closed-islands) |
+| [1992-find-all-groups-of-farmland](https://github.com/asif-2123/LeetCode_DSA/tree/master/1992-find-all-groups-of-farmland) |
 ## Quicksort
 |  |
 | ------- |
