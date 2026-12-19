@@ -25,6 +25,7 @@
 | [0032-longest-valid-parentheses](https://github.com/asif-2123/LeetCode_DSA/tree/master/0032-longest-valid-parentheses) |
 | [0070-climbing-stairs](https://github.com/asif-2123/LeetCode_DSA/tree/master/0070-climbing-stairs) |
 | [0322-coin-change](https://github.com/asif-2123/LeetCode_DSA/tree/master/0322-coin-change) |
+| [0494-target-sum](https://github.com/asif-2123/LeetCode_DSA/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/asif-2123/LeetCode_DSA/tree/master/0509-fibonacci-number) |
 | [0678-valid-parenthesis-string](https://github.com/asif-2123/LeetCode_DSA/tree/master/0678-valid-parenthesis-string) |
 | [0746-min-cost-climbing-stairs](https://github.com/asif-2123/LeetCode_DSA/tree/master/0746-min-cost-climbing-stairs) |
@@ -34,6 +35,7 @@
 | ------- |
 | [0022-generate-parentheses](https://github.com/asif-2123/LeetCode_DSA/tree/master/0022-generate-parentheses) |
 | [0301-remove-invalid-parentheses](https://github.com/asif-2123/LeetCode_DSA/tree/master/0301-remove-invalid-parentheses) |
+| [0494-target-sum](https://github.com/asif-2123/LeetCode_DSA/tree/master/0494-target-sum) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -88,6 +90,7 @@
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/asif-2123/LeetCode_DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0455-assign-cookies](https://github.com/asif-2123/LeetCode_DSA/tree/master/0455-assign-cookies) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/asif-2123/LeetCode_DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0494-target-sum](https://github.com/asif-2123/LeetCode_DSA/tree/master/0494-target-sum) |
 | [0746-min-cost-climbing-stairs](https://github.com/asif-2123/LeetCode_DSA/tree/master/0746-min-cost-climbing-stairs) |
 | [0912-sort-an-array](https://github.com/asif-2123/LeetCode_DSA/tree/master/0912-sort-an-array) |
 | [1254-number-of-closed-islands](https://github.com/asif-2123/LeetCode_DSA/tree/master/1254-number-of-closed-islands) |
@@ -334,8 +337,13 @@
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/asif-2123/LeetCode_DSA/tree/master/0322-coin-change) |
+| [0494-target-sum](https://github.com/asif-2123/LeetCode_DSA/tree/master/0494-target-sum) |
 ## Complete Knapsack
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/asif-2123/LeetCode_DSA/tree/master/0322-coin-change) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/asif-2123/LeetCode_DSA/tree/master/0494-target-sum) |
 <!---LeetCode Topics End-->
