@@ -25,6 +25,7 @@
 | [0022-generate-parentheses](https://github.com/asif-2123/LeetCode_DSA/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/asif-2123/LeetCode_DSA/tree/master/0032-longest-valid-parentheses) |
 | [0070-climbing-stairs](https://github.com/asif-2123/LeetCode_DSA/tree/master/0070-climbing-stairs) |
+| [0300-longest-increasing-subsequence](https://github.com/asif-2123/LeetCode_DSA/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/asif-2123/LeetCode_DSA/tree/master/0322-coin-change) |
 | [0494-target-sum](https://github.com/asif-2123/LeetCode_DSA/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/asif-2123/LeetCode_DSA/tree/master/0509-fibonacci-number) |
@@ -88,6 +89,7 @@
 | [0027-remove-element](https://github.com/asif-2123/LeetCode_DSA/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/asif-2123/LeetCode_DSA/tree/master/0035-search-insert-position) |
 | [0049-group-anagrams](https://github.com/asif-2123/LeetCode_DSA/tree/master/0049-group-anagrams) |
+| [0300-longest-increasing-subsequence](https://github.com/asif-2123/LeetCode_DSA/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/asif-2123/LeetCode_DSA/tree/master/0322-coin-change) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/asif-2123/LeetCode_DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0455-assign-cookies](https://github.com/asif-2123/LeetCode_DSA/tree/master/0455-assign-cookies) |
@@ -187,6 +189,7 @@
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/asif-2123/LeetCode_DSA/tree/master/0035-search-insert-position) |
+| [0300-longest-increasing-subsequence](https://github.com/asif-2123/LeetCode_DSA/tree/master/0300-longest-increasing-subsequence) |
 | [1201-ugly-number-iii](https://github.com/asif-2123/LeetCode_DSA/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/asif-2123/LeetCode_DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/asif-2123/LeetCode_DSA/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -353,4 +356,8 @@
 |  |
 | ------- |
 | [1143-longest-common-subsequence](https://github.com/asif-2123/LeetCode_DSA/tree/master/1143-longest-common-subsequence) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0300-longest-increasing-subsequence](https://github.com/asif-2123/LeetCode_DSA/tree/master/0300-longest-increasing-subsequence) |
 <!---LeetCode Topics End-->
