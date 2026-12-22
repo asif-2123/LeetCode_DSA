@@ -25,6 +25,7 @@
 | [0022-generate-parentheses](https://github.com/asif-2123/LeetCode_DSA/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/asif-2123/LeetCode_DSA/tree/master/0032-longest-valid-parentheses) |
 | [0070-climbing-stairs](https://github.com/asif-2123/LeetCode_DSA/tree/master/0070-climbing-stairs) |
+| [0096-unique-binary-search-trees](https://github.com/asif-2123/LeetCode_DSA/tree/master/0096-unique-binary-search-trees) |
 | [0300-longest-increasing-subsequence](https://github.com/asif-2123/LeetCode_DSA/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/asif-2123/LeetCode_DSA/tree/master/0322-coin-change) |
 | [0494-target-sum](https://github.com/asif-2123/LeetCode_DSA/tree/master/0494-target-sum) |
@@ -145,6 +146,7 @@
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/asif-2123/LeetCode_DSA/tree/master/0070-climbing-stairs) |
+| [0096-unique-binary-search-trees](https://github.com/asif-2123/LeetCode_DSA/tree/master/0096-unique-binary-search-trees) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/asif-2123/LeetCode_DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/asif-2123/LeetCode_DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0509-fibonacci-number](https://github.com/asif-2123/LeetCode_DSA/tree/master/0509-fibonacci-number) |
@@ -222,6 +224,7 @@
 ## Tree
 |  |
 | ------- |
+| [0096-unique-binary-search-trees](https://github.com/asif-2123/LeetCode_DSA/tree/master/0096-unique-binary-search-trees) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/asif-2123/LeetCode_DSA/tree/master/0104-maximum-depth-of-binary-tree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/asif-2123/LeetCode_DSA/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Union-Find
@@ -232,6 +235,7 @@
 ## Binary Search Tree
 |  |
 | ------- |
+| [0096-unique-binary-search-trees](https://github.com/asif-2123/LeetCode_DSA/tree/master/0096-unique-binary-search-trees) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/asif-2123/LeetCode_DSA/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Memoization
 |  |
@@ -247,6 +251,7 @@
 ## Binary Tree
 |  |
 | ------- |
+| [0096-unique-binary-search-trees](https://github.com/asif-2123/LeetCode_DSA/tree/master/0096-unique-binary-search-trees) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/asif-2123/LeetCode_DSA/tree/master/0104-maximum-depth-of-binary-tree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/asif-2123/LeetCode_DSA/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Fermat's Little Theorem
