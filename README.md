@@ -34,6 +34,7 @@
 | [0678-valid-parenthesis-string](https://github.com/asif-2123/LeetCode_DSA/tree/master/0678-valid-parenthesis-string) |
 | [0746-min-cost-climbing-stairs](https://github.com/asif-2123/LeetCode_DSA/tree/master/0746-min-cost-climbing-stairs) |
 | [1143-longest-common-subsequence](https://github.com/asif-2123/LeetCode_DSA/tree/master/1143-longest-common-subsequence) |
+| [1547-minimum-cost-to-cut-a-stick](https://github.com/asif-2123/LeetCode_DSA/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/asif-2123/LeetCode_DSA/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Backtracking
 |  |
@@ -102,6 +103,7 @@
 | [0912-sort-an-array](https://github.com/asif-2123/LeetCode_DSA/tree/master/0912-sort-an-array) |
 | [1254-number-of-closed-islands](https://github.com/asif-2123/LeetCode_DSA/tree/master/1254-number-of-closed-islands) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/asif-2123/LeetCode_DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1547-minimum-cost-to-cut-a-stick](https://github.com/asif-2123/LeetCode_DSA/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/asif-2123/LeetCode_DSA/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1992-find-all-groups-of-farmland](https://github.com/asif-2123/LeetCode_DSA/tree/master/1992-find-all-groups-of-farmland) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/asif-2123/LeetCode_DSA/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -134,6 +136,7 @@
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/asif-2123/LeetCode_DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0912-sort-an-array](https://github.com/asif-2123/LeetCode_DSA/tree/master/0912-sort-an-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/asif-2123/LeetCode_DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1547-minimum-cost-to-cut-a-stick](https://github.com/asif-2123/LeetCode_DSA/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/asif-2123/LeetCode_DSA/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/asif-2123/LeetCode_DSA/tree/master/2333-minimum-sum-of-squared-difference) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/asif-2123/LeetCode_DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
