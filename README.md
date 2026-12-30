@@ -328,6 +328,7 @@
 | [1075-project-employees-i](https://github.com/asif-2123/LeetCode_DSA/tree/master/1075-project-employees-i) |
 | [1084-sales-analysis-iii](https://github.com/asif-2123/LeetCode_DSA/tree/master/1084-sales-analysis-iii) |
 | [1141-user-activity-for-the-past-30-days-i](https://github.com/asif-2123/LeetCode_DSA/tree/master/1141-user-activity-for-the-past-30-days-i) |
+| [1148-article-views-i](https://github.com/asif-2123/LeetCode_DSA/tree/master/1148-article-views-i) |
 | [3451-find-invalid-ip-addresses](https://github.com/asif-2123/LeetCode_DSA/tree/master/3451-find-invalid-ip-addresses) |
 ## Sliding Window
 |  |
