@@ -385,4 +385,8 @@
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/asif-2123/LeetCode_DSA/tree/master/0300-longest-increasing-subsequence) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/asif-2123/LeetCode_DSA/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
