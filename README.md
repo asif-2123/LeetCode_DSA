@@ -202,6 +202,7 @@
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/asif-2123/LeetCode_DSA/tree/master/0035-search-insert-position) |
+| [0278-first-bad-version](https://github.com/asif-2123/LeetCode_DSA/tree/master/0278-first-bad-version) |
 | [0300-longest-increasing-subsequence](https://github.com/asif-2123/LeetCode_DSA/tree/master/0300-longest-increasing-subsequence) |
 | [1201-ugly-number-iii](https://github.com/asif-2123/LeetCode_DSA/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/asif-2123/LeetCode_DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -389,4 +390,8 @@
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/asif-2123/LeetCode_DSA/tree/master/1791-find-center-of-star-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/asif-2123/LeetCode_DSA/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
