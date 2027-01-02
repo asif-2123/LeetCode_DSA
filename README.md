@@ -14,6 +14,7 @@
 | [1021-remove-outermost-parentheses](https://github.com/asif-2123/LeetCode_DSA/tree/master/1021-remove-outermost-parentheses) |
 | [1143-longest-common-subsequence](https://github.com/asif-2123/LeetCode_DSA/tree/master/1143-longest-common-subsequence) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/asif-2123/LeetCode_DSA/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [1796-second-largest-digit-in-a-string](https://github.com/asif-2123/LeetCode_DSA/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/asif-2123/LeetCode_DSA/tree/master/1844-replace-all-digits-with-characters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/asif-2123/LeetCode_DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/asif-2123/LeetCode_DSA/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -216,6 +217,7 @@
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/asif-2123/LeetCode_DSA/tree/master/0049-group-anagrams) |
+| [1796-second-largest-digit-in-a-string](https://github.com/asif-2123/LeetCode_DSA/tree/master/1796-second-largest-digit-in-a-string) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/asif-2123/LeetCode_DSA/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/asif-2123/LeetCode_DSA/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/asif-2123/LeetCode_DSA/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
